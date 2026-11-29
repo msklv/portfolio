@@ -7,11 +7,12 @@
 ## Страницы
 
 - [Обо мне](https://sokolov.im/): роль, экспертиза, чем могу помочь, контакты и соцсети
-- [Посты и выступления](https://sokolov.im/posts): все материалы, 11 шт., свежие сверху
-- [🎓 Образование и сертификаты](https://sokolov.im/certificates): образование, курсы, сертификаты
+- [Посты и выступления](https://sokolov.im/posts): все материалы, 12 шт., свежие сверху
+- [Образование и сертификаты](https://sokolov.im/certificates): образование, курсы, сертификаты
 
-## Материалы (11, по дате)
+## Материалы (12, по дате)
 
+- [Мастер-класс «Свой LLM‑инференс из конструктора: семь кейсов на одной потребительской карте»](https://sokolov.im/posts/highload-2026-llm-inference) — 2026-12-01 — HighLoad++ 2026, Москва — on-prem ИИ-стек из open-source на одной RTX 5060 Ti и семь практических кейсов
 - [Выступление Создание Центров Компетенций. Трансформация инженерных и DevOps-практик в крупных компаниях](https://sokolov.im/posts/bankit-centers-of-competence) — 2025-10-25 — Доклад на BankIT — Международном форуме по банковским ИТ, Минск
 - [Статья Что меняется в Highload-системах с точки зрения DevOps?](https://sokolov.im/posts/it-world-highload-devops) — 2025-03-10 — Авторская статья и экспертное мнение для IT-World, раздел «Управление ИТ»
 - [Выступление Когда Powershell лучше, чем Ansible? Рецепты приготовления на 1000+ серверов](https://sokolov.im/posts/highload-2024) — 2024-12-02 — На HighLoad 2024 Москва 2 декабря 2024.
@@ -26,11 +27,12 @@
 
 ## Теги
 
+- [devops](https://sokolov.im/tags/devops): 6
+- [speech](https://sokolov.im/tags/speech): 5
 - [management](https://sokolov.im/tags/management): 5
-- [devops](https://sokolov.im/tags/devops): 5
-- [speech](https://sokolov.im/tags/speech): 4
 - [agile](https://sokolov.im/tags/agile): 3
 - [science](https://sokolov.im/tags/science): 2
+- [ai](https://sokolov.im/tags/ai): 1
 - [article](https://sokolov.im/tags/article): 1
 - [data](https://sokolov.im/tags/data): 1
 - [hackathon](https://sokolov.im/tags/hackathon): 1
