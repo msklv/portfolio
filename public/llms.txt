@@ -7,16 +7,18 @@
 ## Страницы
 
 - [Обо мне](https://sokolov.im/): роль, экспертиза, чем могу помочь, контакты и соцсети
-- [Посты и выступления](https://sokolov.im/posts): все материалы, 12 шт., свежие сверху
+- [Посты и выступления](https://sokolov.im/posts): все материалы, 14 шт., свежие сверху
 - [Образование и сертификаты](https://sokolov.im/certificates): образование, курсы, сертификаты
 
-## Материалы (12, по дате)
+## Материалы (14, по дате)
 
 - [Мастер-класс «Свой LLM‑инференс из конструктора: семь кейсов на одной потребительской карте»](https://sokolov.im/posts/highload-2026-llm-inference) — 2026-12-01 — HighLoad++ 2026, Москва — on-prem ИИ-стек из open-source на одной RTX 5060 Ti и семь практических кейсов
 - [Выступление Создание Центров Компетенций. Трансформация инженерных и DevOps-практик в крупных компаниях](https://sokolov.im/posts/bankit-centers-of-competence) — 2025-10-25 — Доклад на BankIT — Международном форуме по банковским ИТ, Минск
 - [Статья Что меняется в Highload-системах с точки зрения DevOps?](https://sokolov.im/posts/it-world-highload-devops) — 2025-03-10 — Авторская статья и экспертное мнение для IT-World, раздел «Управление ИТ»
 - [Выступление Когда Powershell лучше, чем Ansible? Рецепты приготовления на 1000+ серверов](https://sokolov.im/posts/highload-2024) — 2024-12-02 — На HighLoad 2024 Москва 2 декабря 2024.
 - [Выступление Ускоренный запуск квартального планирования в ЗАГС и импортозамещение АИС Налог](https://sokolov.im/posts/enterprise-agile-2024) — 2024-11-18 — Внедрение элементов SAFe® в государственные структуры различного масштаба — от 5 до 17 команд
+- [Как измерить разработку и DevOps?](https://sokolov.im/posts/kak-izmerit-razrabotku-i-devops) — 2023-10-25 — DORA, SPACE и метрики SDLC — что и на каком уровне измерять, чтобы решения принимались по данным
+- [Как организовать Центр компетенций в крупной компании](https://sokolov.im/posts/kak-organizovat-centr-kompetenciy) — 2022-03-29 — Когда компании нужен Центр компетенций, какая команда его тянет, как он живёт и по каким метрикам измерять пользу
 - [Соорганизация PI Planning на 12 ART's](https://sokolov.im/posts/pi-planning-12-art) — 2022-02-01 — Кейс в процессе подготовки
 - [Запуск платформенного ART из 8+8 команд по Data Governance](https://sokolov.im/posts/data-gov-art) — 2021-12-15 — Кейс в процессе подготовки
 - [Открытый практикум по Azure DevOps](https://sokolov.im/posts/workshop-devops) — 2019-12-12 — Практикум для 200 слушателей на площадке Rebrainme
@@ -27,11 +29,11 @@
 
 ## Теги
 
-- [devops](https://sokolov.im/tags/devops): 6
+- [devops](https://sokolov.im/tags/devops): 7
+- [management](https://sokolov.im/tags/management): 7
 - [speech](https://sokolov.im/tags/speech): 5
-- [management](https://sokolov.im/tags/management): 5
-- [agile](https://sokolov.im/tags/agile): 3
-- [article](https://sokolov.im/tags/article): 2
+- [article](https://sokolov.im/tags/article): 4
+- [agile](https://sokolov.im/tags/agile): 4
 - [science](https://sokolov.im/tags/science): 2
 - [ai](https://sokolov.im/tags/ai): 1
 - [data](https://sokolov.im/tags/data): 1

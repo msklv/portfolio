@@ -776,6 +776,11 @@ a.tag:hover {
   font-style: italic;
 }
 
+.article-body strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 .article-body hr {
   margin: 2.4em 0;
   border: 0;
