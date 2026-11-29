@@ -18,9 +18,14 @@ const virtualModule = {
 
 export default withNextra({
   ...virtualModule,
+  // Next 16 собирает Turbopack'ом по умолчанию, а хук webpack() там игнорируется.
+  // Встроенный turbopack-алиас Nextra указывает на @vercel/turbopack-next/mdx-import-source,
+  // которого в Next 16 нет, — переопределяем на реальный провайдер темы.
+  turbopack: {
+    resolveAlias: {
+      'next-mdx-import-source-file': 'nextra-theme-blog'
+    }
+  },
   reactStrictMode: true,
-  output: 'standalone',
-  experimental: {
-    mdxRs: false
-  }
+  output: 'standalone'
 })
