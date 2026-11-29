@@ -1,327 +1,1041 @@
+/* ─────────────────────────────────────────────────────────────
+   sokolov.im — редакционная двухколоночная тема.
+   Тёплый тёмный фон по умолчанию + кремовая светлая тема,
+   один акцент (терракота), крупная типографика, тонкие линии.
+   ───────────────────────────────────────────────────────────── */
+
 @font-face {
-  font-family: 'Inter var';
+  font-family: 'Onest';
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url(/fonts/Inter-roman.latin.var.woff2) format('woff2');
+  src: url(/fonts/onest-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 @font-face {
-  font-family: 'Inter var';
-  font-style: italic;
+  font-family: 'Onest';
+  font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url(/fonts/Inter-italic.latin.var.woff2) format('woff2');
-  font-named-instance: 'Italic';
+  src: url(/fonts/onest-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/*
- * Design tokens. `--tw-prose-*` are consumed directly by the theme's
- * compiled Tailwind Typography CSS (`.nx-prose`), so redefining them here
- * re-themes article body copy in light mode for free. Dark mode is NOT
- * variable-driven in this theme (nextra-theme-blog@2 bakes a separate
- * `dark:nx-prose-dark` variant with hardcoded hex colors at build time),
- * so dark article typography is overridden explicitly further down.
- */
 :root {
-  color-scheme: light;
+  --bg: #1e1d1b;
+  --bg-soft: #262420;
+  --text: #f2efe7;
+  --muted: #948f85;
+  --faint: #c7c3b9;
+  --rule: #35332d;
+  --accent: #d97757;
+  --card-hover: rgba(255, 255, 255, 0.035);
+  --selection-bg: rgba(217, 119, 87, 0.28);
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
 
-  --bg: #faf9f6;
-  --bg-elevated: #ffffff;
-  --fg: #1c1b19;
-  --fg-muted: #6f6b62;
-  --fg-faint: #9a968c;
-  --accent: #ac431f;
-  --accent-hover: #8a3518;
-  --border: #e6e1d7;
-  --code-bg: #f1ede3;
-  --code-fg: #302d27;
-  --selection-bg: #f3ddb8;
+  --sans: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
 
-  --tw-prose-body: var(--fg);
-  --tw-prose-headings: var(--fg);
-  --tw-prose-lead: var(--fg-muted);
-  --tw-prose-links: var(--fg);
-  --tw-prose-bold: var(--fg);
-  --tw-prose-counters: var(--fg-muted);
-  --tw-prose-bullets: var(--fg-faint);
-  --tw-prose-hr: var(--border);
-  --tw-prose-quotes: var(--fg);
-  --tw-prose-quote-borders: var(--accent);
-  --tw-prose-captions: var(--fg-muted);
-  --tw-prose-code: var(--code-fg);
-  --tw-prose-pre-bg: var(--code-bg);
-  --tw-prose-pre-code: var(--code-fg);
-  --tw-prose-th-borders: var(--border);
-  --tw-prose-td-borders: var(--border);
+  --step--2: clamp(11px, 0.64rem + 0.06vw, 12px);
+  --step--1: clamp(14px, 0.86rem + 0.15vw, 15px);
+  --step-0: clamp(16px, 0.97rem + 0.22vw, 17.5px);
+  --step-1: clamp(19px, 1.05rem + 0.5vw, 22px);
+  --step-2: clamp(26px, 1.4rem + 1.1vw, 34px);
+  --step-3: clamp(32px, 1.65rem + 1.55vw, 50px);
+
+  color-scheme: dark;
 }
 
-html.dark {
-  color-scheme: dark;
+html.light {
+  --bg: #faf4ed;
+  --bg-soft: #f2e9de;
+  --text: #26211c;
+  --muted: #6e675e;
+  --faint: #4e4942;
+  --rule: #e9ddcf;
+  --accent: #b25436;
+  --card-hover: rgba(60, 40, 20, 0.045);
+  --selection-bg: rgba(217, 119, 87, 0.26);
+  --shadow: 0 16px 34px rgba(40, 34, 20, 0.16);
 
-  --bg: #17160f;
-  --bg-elevated: #1e1c15;
-  --fg: #ece8dc;
-  --fg-muted: #a8a396;
-  --fg-faint: #716c5f;
-  --accent: #e28a5f;
-  --accent-hover: #ee9d76;
-  --border: #322f24;
-  --code-bg: #1f1d15;
-  --code-fg: #ece8dc;
-  --selection-bg: #4a3a1c;
-
-  --tw-prose-pre-bg: var(--code-bg);
-  --tw-prose-pre-code: var(--code-fg);
+  color-scheme: light;
 }
 
 * {
-  border-color: var(--border);
+  border-color: var(--rule);
+}
+
+html {
+  background-color: var(--bg);
+  background-image: radial-gradient(
+    900px 480px at 78% -8%,
+    color-mix(in srgb, var(--accent) 7%, transparent),
+    transparent 70%
+  );
+  background-repeat: no-repeat;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.45s ease, color 0.45s ease;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--sans);
+  letter-spacing: -0.01em;
 }
 
 ::selection {
   background: var(--selection-bg);
 }
 
-html {
-  background: var(--bg);
+a {
+  color: inherit;
 }
 
-body {
-  background: var(--bg);
-  color: var(--fg);
-  font-family: 'Inter var', system-ui, -apple-system, BlinkMacSystemFont,
-    'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif,
-    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
-  -webkit-font-smoothing: subpixel-antialiased;
-  font-feature-settings: 'case' 1, 'cpsp' 1, 'dlig' 1, 'cv01' 1, 'cv02',
-    'cv03' 1, 'cv04' 1;
-  font-variation-settings: 'wght' 450;
-  font-variant: common-ligatures contextual;
-  letter-spacing: -0.02em;
-  transition: background-color 0.15s ease;
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
-b,
-strong,
-h3,
-h4,
-h5,
-h6 {
-  font-variation-settings: 'wght' 650;
-}
-h1 {
-  font-variation-settings: 'wght' 850;
-}
-h2 {
-  font-variation-settings: 'wght' 750;
+/* ── Каркас ───────────────────────────────────────────────── */
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(40px, 5vw, 84px);
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 clamp(24px, 5vw, 48px);
 }
 
-.content-visibility-optimization {
-  content-visibility: auto;
-  contain-intrinsic-size: 1000px;
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: clamp(56px, 9vh, 96px);
+  padding-bottom: clamp(24px, 4vh, 40px);
 }
 
-@media screen and (min-device-pixel-ratio: 1.5),
-  screen and (min-resolution: 1.5dppx) {
-  body {
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+.sidebar-top {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+@media (min-width: 1024px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
   }
 }
 
-details summary {
-  cursor: pointer;
+.content {
+  min-width: 0;
+  max-width: 660px;
+  padding-top: clamp(56px, 9vh, 96px);
+  padding-bottom: clamp(48px, 8vh, 96px);
 }
 
-/*
- * The theme's `article.nx-container` ships with no horizontal margin or
- * padding at any breakpoint, so on wide viewports content pins to the
- * left edge instead of centering, and on narrow ones text touches the
- * screen edges. Fix layout here rather than in the theme.
- */
-#__next > article.nx-container {
-  margin-inline: auto;
-  padding-inline: 1.25rem;
-}
-@media screen and (min-width: 640px) {
-  #__next > article.nx-container {
-    padding-inline: 2rem;
-  }
+/* nextra-theme-blog задаёт глобальный отступ article (5rem/8rem) —
+   для собственной сетки он не нужен */
+.content article {
+  padding-top: 0;
+  padding-bottom: 0;
 }
 
-/* Typography rhythm inside article content */
-.nx-prose {
-  font-size: 1.0625rem;
-  line-height: 1.75;
+/* ── Личность в левой колонке ─────────────────────────────── */
+
+.name {
+  display: inline-block;
+  font-size: var(--step-3);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  text-decoration: none;
+  color: var(--text);
 }
-.nx-prose h1 {
-  margin-bottom: 0.4em;
+
+.name .dot {
+  display: inline-block;
+  width: 0.13em;
+  height: 0.13em;
+  margin-left: 0.07em;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: 0.1em;
+}
+
+.role {
+  margin-top: 14px;
+  font-size: var(--step-1);
+  font-weight: 500;
   letter-spacing: -0.015em;
 }
-.nx-prose h2,
-.nx-prose h3 {
-  margin-top: 2.5em;
+
+.tagline {
+  margin-top: 16px;
+  max-width: 24em;
+  font-size: var(--step-0);
+  line-height: 1.6;
+  color: var(--faint);
+  text-wrap: pretty;
 }
-.nx-prose a {
-  text-decoration-color: var(--border);
+
+.status {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 20px;
+  font-size: var(--step--1);
+  line-height: 1.55;
+  color: #7fb87f;
+}
+
+html.light .status {
+  color: #3a713a;
+}
+
+.status-dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin-top: 0.62em;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 22%, transparent);
+  animation: status-pulse 2.6s ease-in-out infinite;
+}
+
+@keyframes status-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.portrait {
+  margin-top: clamp(24px, 4vh, 40px);
+  width: min(100%, 250px);
+  flex: 0 1 auto;
+  align-self: flex-start;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow);
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* В тёмной теме кадр с белым фоном бьёт по глазам — гасим яркость */
+html:not(.light) .portrait img {
+  filter: brightness(0.94) saturate(0.95);
+}
+
+@media (min-width: 1024px) {
+  .portrait {
+    width: min(100%, clamp(120px, 20vh, 250px));
+  }
+}
+
+.nav {
+  margin-top: clamp(28px, 4vh, 44px);
+}
+
+.nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 7px 0;
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-line {
+  display: block;
+  width: 26px;
+  height: 1px;
+  background: var(--muted);
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--text);
+}
+
+.nav a:hover .nav-line,
+.nav a.active .nav-line {
+  width: 48px;
+  background: var(--text);
+}
+
+.nav a.active .nav-line {
+  background: var(--accent);
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: clamp(28px, 4vh, 44px);
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.social-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+.social-link:hover {
+  color: var(--text);
+  transform: translateY(-2px);
+}
+
+.social-link--text {
+  gap: 8px;
+  margin-right: 4px;
+  padding: 6px 12px 6px 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--rule));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--text);
+  font-size: var(--step--1);
+  font-weight: 600;
+}
+
+.social-link--text span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.social-link--text:hover {
+  color: var(--accent);
+  transform: none;
+  border-color: var(--accent);
+}
+
+.social-link--text:hover span {
+  text-decoration-color: var(--accent);
+}
+
+/* ── Типографика контента ─────────────────────────────────── */
+
+.page-body > p:first-child {
+  font-size: var(--step-1);
+  line-height: 1.6;
+  color: var(--faint);
+  text-wrap: pretty;
+}
+
+.page-body p,
+.article-body p {
+  margin: 0 0 1.1em;
+  color: var(--faint);
+}
+
+.page-body a,
+.article-body a {
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
-.nx-prose a:hover {
+
+.page-body a:hover,
+.article-body a:hover {
   color: var(--accent);
   text-decoration-color: var(--accent);
 }
-.nx-prose code {
-  background: var(--code-bg);
-  border-radius: 4px;
-  padding: 0.15em 0.4em;
+
+/* Ссылка-действие отдельной строкой: «Все материалы →» */
+.page-body p:has(> a:only-child) {
+  margin: 1.2em 0 0;
+}
+
+.page-body p:has(> a:only-child) > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 2px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: gap 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.page-body p:has(> a:only-child) > a:hover {
+  gap: 13px;
+  border-color: var(--accent);
+}
+
+.page-body strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Секции-«надзаголовки»: маленькие капсы с линией */
+.page-body h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 2.6em 0 1em;
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.page-body h2::after {
+  content: '';
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--rule);
+}
+
+.page-body h2:first-child {
+  margin-top: 0;
+}
+
+.page-body h3 {
+  margin: 2em 0 0.6em;
+  font-size: var(--step-0);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.page-body ul,
+.page-body ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--rule);
+}
+
+.page-body li {
+  position: relative;
+  padding: 13px 0 13px 24px;
+  border-top: 1px solid var(--rule);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  color: var(--faint);
+}
+
+.page-body li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 1.85em;
+  width: 10px;
+  height: 1px;
+  background: var(--accent);
+}
+
+.page-body li strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Пункт с ведущим жирным — карточка «чем могу помочь» */
+.page-body li:has(> strong:first-child) {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.page-body li:has(> strong:first-child) > strong:first-child {
+  display: block;
+  margin-bottom: 3px;
+  font-size: var(--step-0);
+  letter-spacing: -0.005em;
+}
+
+/* ── Шапки страниц и статей ───────────────────────────────── */
+
+.page-head {
+  margin-bottom: 28px;
+}
+
+.page-head h1 {
+  font-size: var(--step-3);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.page-sub {
+  margin-top: 14px;
+  max-width: 36em;
+  font-size: var(--step-0);
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: var(--step--1);
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.article-head {
+  margin-bottom: 2.2em;
+  padding-bottom: 1.6em;
+  border-bottom: 1px solid var(--rule);
+}
+
+.article-head h1 {
+  font-size: clamp(27px, 1.4rem + 1.1vw, 38px);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+.article-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 0;
+  font-size: var(--step--2);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.article-meta .sep {
+  width: 14px;
+  height: 1px;
+  background: var(--rule);
+}
+
+.article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 0;
+}
+
+/* ── Теги ─────────────────────────────────────────────────── */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 13%, transparent);
+  color: color-mix(in srgb, var(--accent) 78%, var(--text));
+  font-size: var(--step--2);
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+html.light .tag {
+  background: rgba(38, 33, 28, 0.055);
+  color: #4a453d;
+}
+
+a.tag:hover {
+  border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+  color: var(--accent);
+}
+
+.tag--current {
+  border-color: color-mix(in srgb, var(--text) 20%, transparent);
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+  color: var(--text);
+}
+
+.tag-count {
+  font-size: 0.85em;
+  opacity: 0.6;
+  font-variant-numeric: tabular-nums;
+}
+
+.tag-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+/* ── Список постов ────────────────────────────────────────── */
+
+.post-list {
+  border-bottom: 1px solid var(--rule);
+}
+
+.post-item {
+  border-top: 1px solid var(--rule);
+}
+
+.post-link {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 24px;
+  margin: 0 -14px;
+  padding: 20px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.post-link:hover {
+  background: var(--card-hover);
+}
+
+.post-date {
+  padding-top: 4px;
+  font-size: var(--step--2);
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.post-title {
+  margin: 0;
+  font-size: var(--step-0);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+  color: var(--text);
+  text-wrap: pretty;
+  transition: color 0.15s ease;
+}
+
+.post-title .arrow {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 0.85em;
+  color: var(--muted);
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.post-link:hover .post-title,
+.post-link:hover .post-title .arrow {
+  color: var(--accent);
+}
+
+.post-link:hover .post-title .arrow {
+  transform: translate(2px, -2px);
+}
+
+.post-desc {
+  margin: 6px 0 0;
+  font-size: var(--step--1);
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+}
+
+/* Компактные списки: главная и колонки */
+.post-list--compact .post-link {
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 20px;
+  padding: 14px 12px;
+}
+
+.post-list--compact .post-title {
+  font-size: var(--step--1);
   font-weight: 500;
 }
-.nx-prose pre code {
-  background: none;
+
+.post-list--compact .post-date {
+  font-size: 11px;
+}
+
+/* ── Тело статьи ──────────────────────────────────────────── */
+
+.article-body {
+  font-size: var(--step-0);
+  line-height: 1.72;
+  color: var(--faint);
+}
+
+.article-body h2 {
+  margin: 2.1em 0 0.65em;
+  font-size: clamp(20px, 1.1rem + 0.55vw, 25px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+
+.article-body h3 {
+  margin: 1.8em 0 0.5em;
+  font-size: var(--step-1);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.article-body ul,
+.article-body ol {
+  margin: 1.1em 0;
+  padding-left: 1.3em;
+}
+
+/* Tailwind-preflight из темы снимает маркеры — возвращаем для текста статьи */
+.article-body ul {
+  list-style: disc;
+}
+
+.article-body ul ul {
+  list-style: circle;
+}
+
+.article-body ol {
+  list-style: decimal;
+}
+
+.article-body li {
+  margin: 0.35em 0;
+  padding-left: 0.2em;
+}
+
+.article-body li::marker {
+  color: var(--muted);
+}
+
+.article-body blockquote {
+  margin: 1.6em 0;
+  padding: 2px 0 2px 20px;
+  border-left: 2px solid var(--accent);
+  color: var(--muted);
+  font-style: italic;
+}
+
+.article-body hr {
+  margin: 2.4em 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.article-body img {
+  height: auto;
+  max-width: 100%;
+  margin: 1.6em 0;
+  border-radius: 10px;
+  border: 1px solid var(--rule);
+}
+
+.article-body table {
+  width: 100%;
+  margin: 1.6em 0;
+  border-collapse: collapse;
+  font-size: var(--step--1);
+}
+
+.article-body th,
+.article-body td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+
+.article-body code {
+  padding: 0.12em 0.36em;
+  border-radius: 4px;
+  background: var(--bg-soft);
+  font-size: 0.9em;
+}
+
+.article-body pre {
+  margin: 1.6em 0;
+  padding: 16px 18px;
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--bg-soft) !important;
+}
+
+.article-body pre code {
   padding: 0;
+  background: none;
+  font-size: 0.88em;
 }
 
-/* Dark-mode article overrides — the theme's dark:nx-prose-dark variant
-   hardcodes its own hex colors rather than consuming CSS variables, so it
-   has to be overridden directly rather than via tokens above. */
-html.dark .nx-prose h1,
-html.dark .nx-prose h2,
-html.dark .nx-prose h3,
-html.dark .nx-prose h4 {
-  color: var(--fg);
-}
-html.dark .nx-prose a {
-  color: var(--fg);
-  text-decoration-color: var(--border);
-}
-html.dark .nx-prose a:hover {
-  color: var(--accent);
-  text-decoration-color: var(--accent);
-}
-html.dark .nx-prose strong {
-  color: var(--fg);
-}
-html.dark .nx-prose blockquote {
-  color: var(--fg-muted);
-  border-left-color: var(--accent);
-}
-html.dark .nx-prose hr {
-  border-color: var(--border);
-}
-html.dark .nx-prose li::marker {
-  color: var(--fg-faint);
-}
-html.dark .nx-prose code {
-  color: var(--code-fg);
-  background: var(--code-bg);
-}
-
-/* Subheading permalink markers */
 .subheading-anchor:after {
-  color: var(--fg-faint) !important;
+  color: var(--muted) !important;
 }
+
 .subheading-anchor:hover:after {
   color: var(--accent) !important;
 }
 
-/* Nav (auto-generated from top-level pages) */
-.nx-prose > div.nx-mb-8 a {
-  color: var(--fg-muted);
-  text-decoration: none;
-  transition: color 0.15s ease;
+/* ── Подвал ───────────────────────────────────────────────── */
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-top: clamp(56px, 8vh, 96px);
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+  font-size: var(--step--2);
+  color: var(--muted);
 }
-.nx-prose > div.nx-mb-8 a:hover {
+
+.site-footer-links {
+  display: flex;
+  gap: 16px;
+}
+
+.site-footer a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
   color: var(--accent);
 }
-.nx-prose > div.nx-mb-8 span.nx-cursor-default {
-  color: var(--fg) !important;
-  font-variation-settings: 'wght' 650;
+
+/* ── Переключатель темы ───────────────────────────────────── */
+
+.theme-toggle {
+  position: fixed;
+  top: max(18px, env(safe-area-inset-top, 18px));
+  right: max(20px, env(safe-area-inset-right, 20px));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
 }
 
-/* Muted meta text (dates, captions, "Read more") reused across pages */
-.nx-text-gray-400,
-.nx-text-gray-300,
-.nx-text-gray-500 {
-  color: var(--fg-muted) !important;
-}
-html.dark .dark\:nx-text-gray-300,
-html.dark .dark\:nx-text-gray-400 {
-  color: var(--fg-muted) !important;
+.theme-toggle svg {
+  width: 15px;
+  height: 15px;
+  transition: color 0.2s ease;
 }
 
-/* Tag chips */
-a.nx-bg-gray-200 {
-  background: var(--bg-elevated);
-  color: var(--fg-muted) !important;
-  border: 1px solid var(--border);
+.theme-toggle .t-sun,
+.theme-toggle .t-moon {
+  color: var(--muted);
 }
-a.nx-bg-gray-200:hover {
-  background: var(--bg-elevated);
-  color: var(--accent) !important;
+
+.theme-toggle[aria-pressed='true'] .t-moon,
+.theme-toggle[aria-pressed='false'] .t-sun {
+  color: var(--text);
+}
+
+.t-track {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text) 12%, transparent);
+}
+
+.t-knob {
+  position: absolute;
+  top: 50%;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--text);
+  transform: translate(0, -50%);
+  transition: transform 0.22s cubic-bezier(0.4, 0.1, 0.2, 1);
+}
+
+.theme-toggle[aria-pressed='true'] .t-knob {
+  transform: translate(16px, -50%);
+}
+
+.theme-toggle:hover .t-track {
   border-color: var(--accent);
 }
-html.dark a.dark\:nx-bg-gray-600 {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  color: var(--fg-muted) !important;
-}
-html.dark a.dark\:nx-bg-gray-600:hover {
-  color: var(--accent) !important;
-  border-color: var(--accent);
+
+/* ── Адаптив ──────────────────────────────────────────────── */
+
+@media (max-width: 1023px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 0 22px;
+  }
+
+  .sidebar {
+    padding-top: 84px;
+    padding-bottom: 0;
+    justify-content: flex-start;
+  }
+
+  .portrait {
+    width: 150px;
+    border-radius: 14px;
+  }
+
+  .nav {
+    margin-top: 28px;
+  }
+
+  .nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
+  .nav a {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    padding: 4px 0;
+  }
+
+  .nav-line {
+    display: none;
+  }
+
+  .socials {
+    gap: 2px;
+    margin-top: 26px;
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .social-link {
+    min-width: 36px;
+    min-height: 40px;
+    padding: 0 4px;
+    justify-content: center;
+  }
+
+  .social-link svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .content {
+    max-width: none;
+    padding-top: 40px;
+    padding-bottom: 64px;
+  }
+
+  .post-link {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding: 16px 12px;
+  }
+
+  .post-date {
+    padding-top: 0;
+  }
+
+  .post-list--compact .post-link {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
-/* Post list */
-.post-item {
-  padding: 1.5rem 0;
-  border-bottom: 1px solid var(--border);
-}
-.post-item:first-of-type {
-  padding-top: 0.5rem;
-}
-.post-item h3 {
-  margin: 0 0 0.35em;
-}
-.post-item h3 a {
-  text-decoration: none;
-}
-.post-item h3 a:hover {
-  color: var(--accent);
-}
-.post-item time {
-  display: block;
-  margin-top: 0.5rem;
-}
-.post-item-more {
-  color: var(--fg-muted);
-  text-decoration: none;
-  white-space: nowrap;
-}
-.post-item-more:hover {
-  color: var(--accent);
+@media (max-width: 600px) {
+  html {
+    font-size: 16px;
+  }
+
+  .page-body li {
+    padding-left: 20px;
+  }
+
+  .page-body li::before {
+    width: 8px;
+  }
+
+  .article-head h1 {
+    font-size: 26px;
+  }
+
+  .site-footer {
+    flex-direction: column;
+  }
 }
 
-/* Dark mode toggle */
-[aria-label='Toggle Dark Mode'] {
-  color: var(--fg-muted);
-  transition: color 0.15s ease;
-}
-[aria-label='Toggle Dark Mode']:hover {
-  color: var(--accent);
-}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 
-img.logo {
-  border-radius: 100%;
-  border: 1px solid var(--border);
-}
-
-/* скрываем мету «• N min read» на страницах блога/темы */
-div.x\:mb-8.x\:flex.x\:gap-3 {
-  display: none;
-}
-
-@media screen and (max-width: 480px) {
-  .nx-prose {
-    font-size: 1rem;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
   }
 }

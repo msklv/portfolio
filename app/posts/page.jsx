@@ -1,40 +1,46 @@
 import Link from 'next/link'
-import { PostCard } from 'nextra-theme-blog'
 import { getPosts } from './get-posts'
+import PostList from '../../components/post-list'
+import { tagLabel } from '../../components/format'
 
 export const metadata = {
-  title: 'Посты'
+  title: 'Статьи и выступления'
 }
 
 export default async function PostsPage() {
   const posts = await getPosts()
-  const allTags = Object.create(null)
+  const counts = Object.create(null)
 
   for (const post of posts) {
     for (const tag of post.frontMatter.tags ?? []) {
-      allTags[tag] ??= 0
-      allTags[tag] += 1
+      counts[tag] ??= 0
+      counts[tag] += 1
     }
   }
 
+  const tags = Object.entries(counts).sort((a, b) => b[1] - a[1])
+
   return (
-    <div data-pagefind-ignore="all">
-      <h1>{metadata.title}</h1>
-      {Object.keys(allTags).length > 0 && (
-        <div
-          className="not-prose"
-          style={{ display: 'flex', flexWrap: 'wrap', gap: '.5rem' }}
-        >
-          {Object.entries(allTags).map(([tag, count]) => (
-            <Link key={tag} href={`/tags/${tag}`} className="nextra-tag">
-              {tag} ({count})
-            </Link>
-          ))}
-        </div>
-      )}
-      {posts.map(post => (
-        <PostCard key={post.route} post={post} />
-      ))}
+    <div className="page-body">
+      <header className="page-head">
+        <h1>Статьи и выступления</h1>
+        <p className="page-sub">
+          {posts.length} материалов: доклады на конференциях, авторские статьи и
+          кейсы из практики.
+        </p>
+      </header>
+
+      <nav className="tag-filter" aria-label="Фильтр по темам">
+        <span className="tag tag--current">все</span>
+        {tags.map(([tag, count]) => (
+          <Link key={tag} href={`/tags/${tag}`} className="tag">
+            {tagLabel(tag)}
+            <span className="tag-count">{count}</span>
+          </Link>
+        ))}
+      </nav>
+
+      <PostList posts={posts} />
     </div>
   )
 }
