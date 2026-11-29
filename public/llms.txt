@@ -22,7 +22,7 @@
 - [Открытый практикум по Azure DevOps](https://sokolov.im/posts/workshop-devops) — 2019-12-12 — Практикум для 200 слушателей на площадке Rebrainme
 - [CERN Mobili-T-Hack в Женеве](https://sokolov.im/posts/cern-mobili-t-hack-2019) — 2019-03-24 — Статья в журнале Virgin Connect
 - [Разработка прототипа системы документирования сети](https://sokolov.im/posts/virgin-mamagment) — 2019-03-18 — Быстрая разработка на заказ прототипа системы
-- [Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании.](https://sokolov.im/posts/pm-spain) — 2018-04-01 — Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании. Масштабирование на 4 европейские страны.  Ссылка на блог msklv.medium.com
+- [Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании](https://sokolov.im/posts/pm-spain) — 2018-04-01 — Кейс 3 — Tech-часть вывода теплотехнического оборудования на рынок Испании и масштабирование на 4 страны ЕС
 - [CERN School of Computing 2014 в University of Minho](https://sokolov.im/posts/cern-csc-2014) — 2014-09-06 — Описание летней школы CSC 2014
 
 ## Теги
@@ -31,9 +31,9 @@
 - [speech](https://sokolov.im/tags/speech): 5
 - [management](https://sokolov.im/tags/management): 5
 - [agile](https://sokolov.im/tags/agile): 3
+- [article](https://sokolov.im/tags/article): 2
 - [science](https://sokolov.im/tags/science): 2
 - [ai](https://sokolov.im/tags/ai): 1
-- [article](https://sokolov.im/tags/article): 1
 - [data](https://sokolov.im/tags/data): 1
 - [hackathon](https://sokolov.im/tags/hackathon): 1
 

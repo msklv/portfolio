@@ -59,6 +59,14 @@ function mdxToMarkdown(body) {
     const alt = (tag.match(/alt=["']([^"']*)["']/) || [])[1] || ''
     return src ? `![${alt}](${absolutize(src)})` : ''
   })
+  // <ZoomImage ... /> (иллюстрация с подписью) -> картинка + курсивная подпись
+  out = out.replace(/<ZoomImage\b[\s\S]*?\/>/g, tag => {
+    const src = (tag.match(/src=["']([^"']+)["']/) || [])[1]
+    const alt = (tag.match(/alt=["']([^"']*)["']/) || [])[1] || ''
+    const caption = (tag.match(/caption=["']([^"']*)["']/) || [])[1]
+    if (!src) return caption || ''
+    return `![${alt}](${absolutize(src)})${caption ? `\n\n*${caption}*` : ''}`
+  })
   // прочие JSX-теги: оставляем текст
   out = out.replace(/<\/?[A-Za-z][^>]*>/g, '')
   // относительные ссылки -> абсолютные
