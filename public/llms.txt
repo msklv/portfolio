@@ -1,0 +1,52 @@
+# Михаил Соколов — sokolov.im
+
+> Персональный сайт Михаила Соколова: GenAI Architect & Engineering Manager, ex-DevOps, ex-RTE. 20+ лет в IT — архитектура масштабных систем, менеджмент, GenAI и LLM-агенты, DevOps/SRE, Agile/SAFe. Выступления и статьи, образование и сертификаты, контакты.
+
+Сайт на русском языке: персональный профиль, выступления на конференциях, статьи и кейсы. Тексты постов пригодны для цитирования со ссылкой на URL материала.
+
+## Страницы
+
+- [Обо мне](https://sokolov.im/): роль, экспертиза, чем могу помочь, контакты и соцсети
+- [Посты и выступления](https://sokolov.im/posts): все материалы, 11 шт., свежие сверху
+- [🎓 Образование и сертификаты](https://sokolov.im/certificates): образование, курсы, сертификаты
+
+## Материалы (11, по дате)
+
+- [Выступление Создание Центров Компетенций. Трансформация инженерных и DevOps-практик в крупных компаниях](https://sokolov.im/posts/bankit-centers-of-competence) — 2025-10-25 — Доклад на BankIT — Международном форуме по банковским ИТ, Минск
+- [Статья Что меняется в Highload-системах с точки зрения DevOps?](https://sokolov.im/posts/it-world-highload-devops) — 2025-03-10 — Авторская статья и экспертное мнение для IT-World, раздел «Управление ИТ»
+- [Выступление Когда Powershell лучше, чем Ansible? Рецепты приготовления на 1000+ серверов](https://sokolov.im/posts/highload-2024) — 2024-12-02 — На HighLoad 2024 Москва 2 декабря 2024.
+- [Выступление Ускоренный запуск квартального планирования в ЗАГС и импортозамещение АИС Налог](https://sokolov.im/posts/enterprise-agile-2024) — 2024-11-18 — Внедрение элементов SAFe® в государственные структуры различного масштаба — от 5 до 17 команд
+- [Соорганизация PI Planning на 12 ART's](https://sokolov.im/posts/pi-planning-12-art) — 2022-02-01 — Кейс в процессе подготовки
+- [Запуск платформенного ART из 8+8 команд по Data Governance](https://sokolov.im/posts/data-gov-art) — 2021-12-15 — Кейс в процессе подготовки
+- [Открытый практикум по Azure DevOps](https://sokolov.im/posts/workshop-devops) — 2019-12-12 — Практикум для 200 слушателей на площадке Rebrainme
+- [CERN Mobili-T-Hack в Женеве](https://sokolov.im/posts/cern-mobili-t-hack-2019) — 2019-03-24 — Статья в журнале Virgin Connect
+- [Разработка прототипа системы документирования сети](https://sokolov.im/posts/virgin-mamagment) — 2019-03-18 — Быстрая разработка на заказ прототипа системы
+- [Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании.](https://sokolov.im/posts/pm-spain) — 2018-04-01 — Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании. Масштабирование на 4 европейские страны.  Ссылка на блог msklv.medium.com
+- [CERN School of Computing 2014 в University of Minho](https://sokolov.im/posts/cern-csc-2014) — 2014-09-06 — Описание летней школы CSC 2014
+
+## Теги
+
+- [management](https://sokolov.im/tags/management): 5
+- [devops](https://sokolov.im/tags/devops): 5
+- [speech](https://sokolov.im/tags/speech): 4
+- [agile](https://sokolov.im/tags/agile): 3
+- [science](https://sokolov.im/tags/science): 2
+- [article](https://sokolov.im/tags/article): 1
+- [data](https://sokolov.im/tags/data): 1
+- [hackathon](https://sokolov.im/tags/hackathon): 1
+
+## Ссылки и контакты
+
+- [Planning Poker](https://pp.sokolov.im/): утилита оценки Story Points
+- [GitHub](https://github.com/msklv): код и open-source
+- [LinkedIn](https://www.linkedin.com/in/sokolovmichael): профиль
+- [Medium](https://msklv.medium.com): блог
+- [VC.ru](https://vc.ru/id442842): публикации
+- [GetMentor](https://getmentor.dev/mentor/mihail-sokolov-819): менторство
+- [Calendly](https://calendly.com/msokolov): запись на встречу
+- [RSS](https://sokolov.im/feed.xml): лента постов
+- [llms-full.txt](https://sokolov.im/llms-full.txt): весь контент сайта одним файлом
+
+## Полный текст
+
+- [llms-full.txt](https://sokolov.im/llms-full.txt): весь контент сайта одним markdown-файлом

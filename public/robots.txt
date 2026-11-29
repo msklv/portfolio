@@ -1,0 +1,6 @@
+# Машинночитаемый контент для LLM/агентов:
+#   https://sokolov.im/llms.txt
+#   https://sokolov.im/llms-full.txt
+
+User-agent: *
+Allow: /

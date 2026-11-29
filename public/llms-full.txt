@@ -1,0 +1,468 @@
+# Михаил Соколов — sokolov.im
+
+> Персональный сайт Михаила Соколова: GenAI Architect & Engineering Manager, ex-DevOps, ex-RTE. 20+ лет в IT — архитектура масштабных систем, менеджмент, GenAI и LLM-агенты, DevOps/SRE, Agile/SAFe. Выступления и статьи, образование и сертификаты, контакты.
+
+Полная версия контента сайта https://sokolov.im для LLM-агентов. Источник: https://sokolov.im/llms.txt
+
+---
+
+## Обо мне
+
+URL: https://sokolov.im/
+
+![Михаил Соколов](https://sokolov.im/images/michael-sokolov-2024-v2.jpg)
+## Михаил Соколов
+### GenAI Architect & Engineering Manager | ex-DevOps | ex-RTE
+
+Простыми словами — 20+ лет в Tech, занимаюсь **отладкой процесса разработки масштабных систем** в области Менеджмента, архитектуры, GenAI и DevOps; член экспертных советов по инженерным практикам.
+
+[🎓 Образование и сертификаты →](https://sokolov.im/certificates)
+
+- Люблю системный подход и управление потоком ценности
+- Выделяю бизнес‑домены, строю архитектурный процесс и создание интеграционного ландшафта
+- Внедряю инженерные практики, GenAI, DevOps/SRE и бережливую философию
+- Трансформирую команды и бизнес‑подразделения
+- Нахожу опережающие метрики, удобные всем сторонам процесса
+- Принятие решений на основе данных, экономический подход
+
+## Могу помочь
+- Архитектура масштабных продуктов, выделение бизнес‑доменов
+- Реинженеринг бизнес процессов под применение LLM Агентов 
+- Управление кросс‑функциональными команд и Tribe (ART)
+- Организация квартальных планирований (PI Planning) и прогноза результата на год
+- Инклюзивное лидерство, мышление роста
+- Практики: DevOps, Облачные платформы
+- Data Governance, подготовка данных к BI и обучению AI моделей
+- Организация Центров компетенций (CoE), технических сообществ (CoP) и сред обмена знаниями
+
+## Утилиты
+- [Planning Poker](https://pp.sokolov.im/) – оценка Story Points
+- Передача чувствительной информации
+
+## Связаться
+- [Записаться на встречу 📆](https://calendly.com/msokolov)
+- Менторство на [GetMentor](https://getmentor.dev/mentor/mihail-sokolov-819)
+
+## Соц‑сети
+- Linkedin [@sokolovmichael](https://www.linkedin.com/in/sokolovmichael)
+- GitHub [@msklv](https://github.com/msklv)
+
+## Сообщества
+- Программный комитет [DevOpsConf 2026](https://devopsconf.io/moscow/2026/committee)
+- Блог [Medium](https://msklv.medium.com)
+- Страница [VC](https://vc.ru/id442842)
+- Telegram группа [Agile Нижнего Новгорода](https://t.me/agile_nn)
+- Telegram канал [Agile🚀Dev](https://t.me/agile4dev)
+
+---
+
+## 🎓 Образование и сертификаты
+
+URL: https://sokolov.im/certificates
+
+## 🎓 Образование
+
+## Образование
+
+- НГТУ им. Р.Е. Алексеева, Химическая технология и Биотехнология, Нижний Новгород.
+## Повышение квалификации, курсы, соревнования
+- Академия спикера, BEsmart, 2025
+- Отказоустойчивый кластер СУБД PostgreSQL/PostgresPro (Corosync/Pacemaker), Postgres Professional, 2024
+- Проектирование интеграционных решений, IBS, 2024
+- Managing Data Science Products and Projects, Lean Data Science University, 2023
+- Проектирование микросервисов, ScrumTrek, 2022
+- Тестирование веб‑приложений, ГНИВЦ, 2022
+- Agile Delivery Manager (OKademy), ScrumTrek, 2022
+- SAFe RTE – Release Train Engineer, Ионов и Партнеры, 2021
+- Leading SAFe, ScrumTrek – Ионов и Партнеры, 2021
+- Ораторское мастерство, КОРОЛЬ ГОВОРИТ!, 2021
+- ScrumTrek, ГПН – Школа Scrum Мастеров, наставник, 2020
+- [CERN Mobili‑T‑Hack](https://indico.cern.ch/event/791709/registrations/participants), Simulation of traffic, победа в номинации, 2019
+- [CERN School of Computing](https://indico.cern.ch/event/298406/), Computer Science, Португалия, 2014
+## Любимые фреймворки и методологии
+- Domain‑Driven Design – выделение бизнес‑домена, масштабная архитектура
+- Scrum – итеративное создание ценности
+- Event‑Driven Architecture – асинхронные распределённые системы
+- DevOps – ускорение разработки, повышение качества
+- SAFe – Agile для корпораций
+- Large‑Scale Scrum (LeSS) – масштабирование Scrum на уровне организации
+
+---
+
+## Посты и выступления
+
+---
+
+### Выступление Создание Центров Компетенций. Трансформация инженерных и DevOps-практик в крупных компаниях
+
+URL: https://sokolov.im/posts/bankit-centers-of-competence | Дата: 2025-10-25 | Теги: speech, management, devops
+
+Описание: Доклад на BankIT — Международном форуме по банковским ИТ, Минск
+
+## Выступление - Создание Центров Компетенций. Трансформация инженерных и DevOps-практик в крупных компаниях
+
+### BankIT - Международный форум по банковским информационным технологиям
+
+- 25 октября 2025
+- Минск, Беларусь
+
+[Сайт форума](https://bankit.by)
+
+### Описание
+
+Как строить Центры Компетенций и трансформировать инженерные и DevOps-практики в крупных компаниях: путь проб, ошибок и рабочих решений.
+
+---
+
+### Статья Что меняется в Highload-системах с точки зрения DevOps?
+
+URL: https://sokolov.im/posts/it-world-highload-devops | Дата: 2025-03-10 | Теги: article, devops
+
+Описание: Авторская статья и экспертное мнение для IT-World, раздел «Управление ИТ»
+
+## Статья - Что меняется в Highload-системах с точки зрения DevOps?
+
+### IT-World
+
+Индустриальное издание о цифровых и информационных технологиях, рубрика «Управление ИТ».
+
+Выступил автором и экспертом: разобрал, какие изменения происходят в высоконагруженных системах через призму DevOps-инженера.
+
+[Читать статью на IT-World](https://www.it-world.ru/cionews/f3hzdvfl9ds0googc8wk8wscgc0s8sw.html)
+
+[Профиль автора на IT-World](https://www.it-world.ru/persons/sokolov-mikhail/)
+
+---
+
+### Выступление Когда Powershell лучше, чем Ansible? Рецепты приготовления на 1000+ серверов
+
+URL: https://sokolov.im/posts/highload-2024 | Дата: 2024-12-02 | Теги: speech, devops
+
+Описание: На HighLoad 2024 Москва 2 декабря 2024.
+
+## Выступление - Когда Powershell лучше, чем Ansible? Рецепты приготовления на 1000+ серверов
+
+### HighLoad++ 2024
+
+- Крупнейшая профессиональная конференция для разработчиков высоконагруженных систем  
+- 2 и 3 декабря 2024.
+- Москва, Кампус СКОЛКОВО
+
+[Описание на сайте конференции](https://highload.ru/moscow/2024/abstracts/12407)
+
+### Описание
+
+Рассмотрим ключевые паттерны использования PowerShell DevOps'ами в распределенных системах с акцентом на практические примеры и бизнес-кейсы. Обсудим, где и почему PowerShell может быть предпочтительнее Ansible. Очертим возможности PowerShell 7 в 2024 году. Включены примеры с кодом, методы логирования и тестирования, а также рекомендации по структуре скриптов для сложных решений.
+
+Доклад ориентирован на тех, кто хочет эффективно использовать PowerShell для автоматизации в DevOps.
+
+### Видео
+
+![HighLoad 2024 Михаил Соколов](https://sokolov.im/images/highload-2024-sokolov-michael.png)
+
+- [youtube](https://www.youtube.com/watch?v=iVRXxu5bmXE)
+
+### [Презентация](https://disk.yandex.ru/i/niRY__asv8EOVg)
+
+---
+
+### Выступление Ускоренный запуск квартального планирования в ЗАГС и импортозамещение АИС Налог
+
+URL: https://sokolov.im/posts/enterprise-agile-2024 | Дата: 2024-11-18 | Теги: speech, management, agile
+
+Описание: Внедрение элементов SAFe® в государственные структуры различного масштаба — от 5 до 17 команд
+
+## Выступление - Ускоренный запуск квартального планирования в ЗАГС и импортозамещение АИС Налог: внедрение элементов SAFe® в государственные структуры различного масштаба — от 5 до 17 команд
+
+### Конференция Enterprise Agile Russia 2024
+
+Конференция об ускорении крупных компаний
+
+О конференцииЛинияЕжегодно конференция собирает успешные примеры Agile-трансформаций крупных организаций России и зарубежья из различных отраслей с использованием всех распространенных фреймворков Enterprise Agility: SAFe®, LeSS, OKR, Nexus и прочих.
+
+Тематика: Agile в госсекторе
+
+### Описание
+
+Ускоренный запуск квартального планирования в ЗАГС и импортозамещение АИС Налог: внедрение элементов SAFe® в государственные структуры различного масштаба — от 5 до 17 команд
+
+- Предпосылки для начала планирования.
+- Подготовка госов для постоянно меняющегося мира.
+- Адаптация PI Planning к специфике команд и задач.
+- Подводные камни при фасилитации больших мероприятий.
+- Метрики и способы измерения успешности прогноза.
+
+### Видео
+
+![enterprise-agile-russia 2024 Михаил Соколов](https://sokolov.im/images/enterprise-agile-russia-2024-sokolov.jpg)
+
+- 18.11.2024, 30 минут
+- [VK Video](https://vk.com/video-210819457_456239756)
+
+### Спикеры
+
+#### Михаил Соколов
+
+ГНИВЦ
+Лидер центра компетенций DevOps, трансформатор
+Влюбленный в Tech инженер и управленец с более чем 15-летним опытом в IT. Лидер центра компетенций DevOps.
+
+#### Василий Хахин
+
+ГНИВЦ
+Трансформатор
+Более 10 лет руковожу различными по численности командами разработки ПО. Продвигаю ценности и принципы Agile и внедряю методы и методологии гибкой разработки в госсекторе уже 10 лет. Дорогу осилит идущий.
+
+---
+
+### Соорганизация PI Planning на 12 ART's
+
+URL: https://sokolov.im/posts/pi-planning-12-art | Дата: 2022-02-01 | Теги: management, agile
+
+Описание: Кейс в процессе подготовки
+
+## Соорганизация PI Planning на 12 ART's
+
+Кейс в процессе подготовки
+
+---
+
+### Запуск платформенного ART из 8+8 команд по Data Governance
+
+URL: https://sokolov.im/posts/data-gov-art | Дата: 2021-12-15 | Теги: management, agile, data
+
+Описание: Кейс в процессе подготовки
+
+## Запуск платформенного ART из 8+8 команд по Data Governance
+
+Кейс в процессе подготовки
+
+---
+
+### Открытый практикум по Azure DevOps
+
+URL: https://sokolov.im/posts/workshop-devops | Дата: 2019-12-12 | Теги: speech, devops
+
+Описание: Практикум для 200 слушателей на площадке Rebrainme
+
+## Открытый практикум по Azure DevOps
+
+### О мероприятии
+
+- Площадка - Rebrainme
+- Аудитория -  200 слушателей
+- [Видео (нет в публичном доступе)](https://lk.rebrainme.com/devops/open-devops/video/125)
+
+![Открытый практикум Azure DevOps - Михаил Соколов](https://sokolov.im/images/screendevops.png)
+
+### Plan of Azure DevOps meeting
+
+- About me
+- Create quick NodeJS App
+- Create Subscriptions, (choose subscriptions and payment plan)
+- Create Org and Project at Azure
+- Create GIT and Repos synchronize
+- Speech about Boards
+- Add Users (Devs, Management, ....)
+- Limitations freeware using
+- Create Build Pipeline
+- Create Dockerfile and windows tests, and update Pipeline
+- Write docker image at docker hub
+- Questions
+
+### Software
+
+- Windows 10
+- Visual Studio Code
+- GitHub Desktop for Windows
+- Docker Desktop for Windows
+
+### Services
+
+- [Azure DevOps](http://devops.azure.com/)
+- [Docker Hub](https://hub.docker.com/)
+
+### Что будет на практикуме?
+
+- Разворачиваем свой NodeJS проект в Azure DevOps.
+- Сравнение с GitLab и цены.
+- Разбираем составные части Azure DevOps
+
+### Price
+
+- [Azure DevOps Pricing](https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/)
+
+### Azure DevOps vs
+
+- [GitLab DevOps Tools](https://about.gitlab.com/devops-tools/)
+- [Azure DevOps vs GitLab – GitLab](https://about.gitlab.com/devops-tools/azure-devops-vs-gitlab.html)
+- [Azure DevOps vs GitLab – Microsoft Docs](https://docs.microsoft.com/en-us/azure/devops/learn/compare/azure-devops-vs-gitlab)
+
+### Кто ведет?
+
+Михаил Соколов - основатель RDB24 (rdb24.com) и действующий PM и DevOps-инженер.
+Опыт в более 10 лет. Работал в Европе. Учился в CERN.
+
+---
+
+### CERN Mobili-T-Hack в Женеве
+
+URL: https://sokolov.im/posts/cern-mobili-t-hack-2019 | Дата: 2019-03-24 | Теги: hackathon, science
+
+Описание: Статья в журнале Virgin Connect
+
+## Статья в журнале Virgin Connect про участие в CERN Mobili-T-Hack в Женеве
+
+*Михаил Соколов*, старший системный администратор ЦУС из Нижнего Новгорода принял участие в международной конференции CERN Mobili-T-Hack в Женеве в марте 2019 года. Это двухдневное мероприятие, которое фокусируется на пересечении цифровых технологий и урбанизации. 
+
+Цель CERN Mobili-T-Hack – собрать широкий спектр мнений в рамках определенных проектов среди представителей разных профессий и сфер деятельности из разных стран и регионов. Среди участников мероприятия были научные сотрудники и представители сферы информационных технологий. На конференции было представлено несколько проектов, посвященных интеграции социальной мобильности, автономной мобильности и интернета вещей (IoT).
+
+![CERN Mobili-T-Hack в Женеве - Михаил Соколов](https://sokolov.im/images/20190323_075657-ANIMATION.gif)
+
+Участниками были представители таких известных компаний и организаций, как: AKKA Corporate Communications, CERN, ONG ICON, University of Geneva, National and Kapodistrian University of Athens (GR) и другие.
+
+![CERN Mobili-T-Hack в Женеве - Михаил Соколов](https://sokolov.im/images/20190323_093622-PANO.jpg)
+
+### Основными проектами конференции были
+
+#### CoMobilis.org
+
+OpenAuto – это открытая платформа обмена аппаратными средствами на основе сервиса ParticleIoT. Цель проекта - создание новой общедоступной платформы для совместного использования автомобилей, позволяющей при одновременном использовании максимально снижать ее стоимость до минимума.
+
+#### ParkinGo
+
+Предоставление интегрированной системы для ввода в эксплуатацию частных парковочных мест для общественного пользования. Система позволяет тем, у кого есть частная парковка, иметь с этого определенный доход.
+
+#### BeltCompass.com
+
+Это совместный проект с Ассоциацией ABA, направленный на изменение и контроль навигации слабовидящих людей.
+
+#### CERN AutonomousVehicles
+
+Моделирование и улучшение транспортного потока через границу с Францией с использованием Интернета для мониторинга трафика в Мейрене.
+
+Этот проект направлен на улучшение транспортного потока за счет предоставления автономных транспортных средств, которые будут формировать маршрут и направлять сотрудников к их рабочему месту.
+
+#### Future Circular Collider Robot (FCCR)
+
+Будущий Кольцевой коллайдер (FCC) - проект беспрецедентного масштаба, длиной 100 километров, это самое большое сооружение в мире. Учитывая в равной степени обусловленную потребность в рабочей силе и опасности, связанные со строительством коллайдера, роботизированная поддержка значительно снизит затраты и улучшит безопасность. Однако строительство здания с помощью роботов - это не только эффективность. Речь идет об безопасности и устойчивости. Из-за своих гигантских размеров техническое обслуживание и ремонт коллайдера являются сложной задачей: в случае возникновения какой-либо проблемы или нештатной ситуации, учитывая, что инженеры и необходимые материалы находятся на расстоянии нескольких километров, срок ее устранения займет длительное время.
+
+![CERN Mobili-T-Hack в Женеве - Михаил Соколов](https://sokolov.im/images/20190322_224559-ANIMATION.gif)
+
+Михаил принимал участие в проекте студентов Женевского университета, который заключался в создании среды моделирования загрузки дорожных систем, на примере дороги, связывающей Францию, Швейцарию и CERN. Команда решила использовать дискретную модель дорожного движения с помощью «сотового автомата». Этот вид модели был предложен и доказан профессором Бастьен Шопар Женевского университета. Такая модель намного проще в реализации, чем непрерывная, и в то же время предлагает очень хорошее представление трафика: пробки, ускорение/затухание, эффект гармошки.
+
+Эта многонациональная команда с участниками из Швейцарии, Испании, Армении и России, прошла в следующий этап. Команда за 2 дня конкурса сильно продвинулась в сходимости моделирования с реальной дорожной ситуацией. Жюри выбрало проект для представления на AIfor Good Global Summit, который состоится 28-31 мая 2019 г., в Женеве (Швейцария) с участием Генерального секретаря ООН Антониу Гутерреша.
+
+![CERN Mobili-T-Hack в Женеве - Михаил Соколов](https://sokolov.im/images/20190323_094757-ANIMATION.gif)
+
+Желаем Михаилу удачи и дальнейшего профессионального развития!​
+
+### Ссылки
+
+- [CERN Mobili-T-Hack](https://indico.cern.ch/event/791709/registrations/participants), Simulation of traffic, 2019, команда победила в номинации
+- [Traffic du CERN - GitHub](https://github.com/msklv/HackTraficCERN)
+
+---
+
+### Разработка прототипа системы документирования сети
+
+URL: https://sokolov.im/posts/virgin-mamagment | Дата: 2019-03-18 | Теги: devops
+
+Описание: Быстрая разработка на заказ прототипа системы
+
+## Разработка прототипа системы документирования сети
+
+### Заказчик
+
+- Virgin Connect
+- Большой региональный ISP с международным капиталом
+
+### Проблематика
+
+- 90% ручных операций в ЦУС при подключении новых абонентов, большие сроки подключения
+- Долгое время устранения поломок
+- Текучка кадров
+
+### Ожидаемый бизнес-результат
+
+- Снижение времени подключения нового абонента в 1,5 раза
+- Автоматическое создание инцидента при сбое у B2B и оповещение ответственных лиц через Telegram
+- Снижение времени устранения неполадок в 2 раза у приоритетной группы клиентов
+  
+### Решение
+
+- Создать на основе NetBox внутренний сервис для документирования ресурсов инфраструктуры (IRM)
+- Автоматически получать сведения для работы система мониторинга на основе Prometeus
+- Автоматизировать часть ручных операций на базе Ansible
+- Получать данные о текущем состоянии системы через Чат-бот в Telegram
+- Передавать данные о инцидентах в отдельную систему управления инцидентами
+
+### Краткое описание развернутого функционала [NetBox](https://github.com/netbox-community/netbox)
+
+- Управление IP-адресами (IPAM) - IP-сети и адреса, VRF и VLAN
+- Документирование 19' стоек для IT оборудования, в разрезе групп и площадок
+- Документирование Устройств - Типы устройств и место их установки.
+- Документирование Подключений - сетевые, консольные и силовые подключения между устройствами.
+- Документирование Виртуализация - виртуальные машины и кластеры
+- Документирование Сетей передачи данных - ISP и других поставщиков услуг
+
+---
+
+### Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании.
+
+URL: https://sokolov.im/posts/pm-spain | Дата: 2018-04-01 | Теги: management
+
+Описание: Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании. Масштабирование на 4 европейские страны.  Ссылка на блог msklv.medium.com
+
+## PM В Испании
+
+- Ссылка на мой блог на Medium [Запуск и расширение фирменной линии отопительного оборудования с цифровыми услугами в Испании. Масштабирование на 4 европейские страны.](https://msklv.medium.com/%D0%BA%D0%B5%D0%B9%D1%81-3-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D0%BD%D0%B0-eu-%D1%80%D1%8B%D0%BD%D0%BE%D0%BA-%D1%82%D0%B5%D0%BF%D0%BB%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D0%BC-df270e4005f6)
+
+---
+
+### CERN School of Computing 2014 в University of Minho
+
+URL: https://sokolov.im/posts/cern-csc-2014 | Дата: 2014-09-06 | Теги: science
+
+Описание: Описание летней школы CSC 2014
+
+## CERN School of Computing 2014 в University of Minho
+
+### Date and Place
+
+The 37th CERN School of Computing will be held in Braga, Portugal from Monday 25 August to Friday 5 September 2014 evening. Students will have to arrive on the Sunday 24th of August and leave on the Saturday 6th of September 2014.
+
+The school will be organized by CERN in collaboration with the University of Minho and LIP.
+
+### Participation
+
+The School is open to postgraduate students and research workers with a few years' experience in elementary particle physics, in computing, in engineering or in related fields. The number of participants is limited to 60 students. Participation is open to all nationalities coming from any country.
+
+Participation to the school is for the entire programme. It is not possible to register or participate at one theme only.
+
+### Programme Highlight
+
+#### Data Technologies
+
+The Data theme presents the state of the art technologies and options for data storing and management in specially demanding environment. It includes security and authentication aspects relevant to data management. The theme is equally divided between lectures and practical exercise sessions.
+
+#### Base Technologies
+
+The Base Technologies theme addresses a selection of the most relevant underlying technologies: software development security, advanced networking as well as computer architecture and performance tuning.
+
+#### Physics Computing
+
+The Physics Computing theme focuses on informatics topics specific to HEP. After setting-the-scene lectures, it addresses Software Engineering Techniques and Data Analysis. The lecturers come from Croatia, Norway, the USA and the UK to teach theory and organize practical work.
+
+### Participants list and Bios
+
+![CERN School of Computing 2014 - Михаил Соколов](https://sokolov.im/images/sokolov-michael-cern-2014.png)
+
+### Photo
+
+![CERN School of Computing 2014](https://sokolov.im/images/photo_cern_csc_2014.jpg)
+
+### Links
+
+- [CERN School of Computing](https://indico.cern.ch/event/298406/). Computer science. Portugal, 2014
+- [CERN School of Computing 2014 - Participants](https://indico.cern.ch/event/298406/images/2931-Participants_Bio_PicturesV2.pdf)

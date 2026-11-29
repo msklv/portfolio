@@ -6,7 +6,8 @@
   "packageManager": "yarn@1.22.22",
   "scripts": {
     "dev": "next",
-    "build": "node ./scripts/gen-rss.js && next build",
+    "build": "node ./scripts/gen-rss.js && node ./scripts/gen-llms.js && next build",
+    "llms": "node ./scripts/gen-llms.js",
     "start": "next start"
   },
   "dependencies": {

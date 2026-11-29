@@ -10,7 +10,7 @@ Hosting is provided by Vercel.
 ### Setup
 ```bash
 yarn                           # Install dependencies
-yarn build                     # Build the project (runs gen-rss.js + Next.js build)
+yarn build                     # Build the project (runs gen-rss.js + gen-llms.js + Next.js build)
 yarn dev                       # Start development server
 ```
 
@@ -166,6 +166,7 @@ export default async function MyComponent() {
 - `next.config.js` - Next.js Nextra configuration
 - `package.json` - Dependencies, build scripts, Prettier config
 - `scripts/gen-rss.js` - RSS feed generation script
+- `scripts/gen-llms.js` - генератор агентской версии сайта: `public/llms.txt` (индекс), `public/llms-full.txt` (весь контент), `public/robots.txt`; запускается в `yarn build`, отдельно — `yarn llms`
 - `styles/main.css` - Custom styles override
 - `pages/posts/` - Blog post storage (all MDX files)
 - `pages/tags/` - Tag-based content

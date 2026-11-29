@@ -7,7 +7,12 @@ import '../styles/main.css'
 export const metadata = {
   title: 'Михаил Соколов — Architect Manager в Tech & GenAI',
   description:
-    'Привет 👋, занимаюсь отладкой процесса разработки масштабных систем в области Менеджмента, архитектуры, GenAI и DevOps.'
+    'Привет 👋, занимаюсь отладкой процесса разработки масштабных систем в области Менеджмента, архитектуры, GenAI и DevOps.',
+  alternates: {
+    types: {
+      'text/markdown': '/llms.txt'
+    }
+  }
 }
 
 export default async function RootLayout({ children }) {
@@ -26,9 +31,13 @@ export default async function RootLayout({ children }) {
           {children}
           <Footer>
             © {new Date().getFullYear()} Михаил Соколов. sokolov.im
-            <a href="/feed.xml" style={{ float: 'right' }}>
-              RSS
-            </a>
+            <span style={{ float: 'right' }}>
+              <a href="/llms.txt" title="Версия сайта для LLM и агентов">
+                llms.txt
+              </a>
+              {' · '}
+              <a href="/feed.xml">RSS</a>
+            </span>
           </Footer>
         </Layout>
       </body>
