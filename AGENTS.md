@@ -1,202 +1,103 @@
-# AGENTS.md for Portfolio Project
+# Портфолио Михаила Соколова
 
-## Project Overview
-This is a personal portfolio website built with Next.js and Nextra (Nextra-theme-blog). The site
-features blog posts, case studies, and personal information as presented by Mikhail Sokolov.
-Hosting is provided by Vercel.
+Отвечай пользователю по-русски, если он явно не попросил другой язык.
 
-## Build, Test, & Lint Commands
+Сайт sokolov.im работает на Next.js 16 (App Router), React 19 и Nextra 4.
+Статьи и страницы написаны в MDX. Хостинг — Vercel.
 
-### Setup
-```bash
-yarn                           # Install dependencies
-yarn build                     # Build the project (runs gen-rss.js + gen-llms.js + Next.js build)
-yarn dev                       # Start development server
-```
+## Работа с проектом
 
-### Testing & Validation
-```bash
-# No explicit test commands found - this is a content-focused portfolio
-# Build validation
-yarn build
+Используй Yarn Classic 1.22.22 из поля `packageManager` в `package.json`.
+Для разработки подходят Node.js 22 и 24. Перед изменением поведения Next.js
+сверяйся с документацией установленной версии в `node_modules/next/dist/docs/app/`.
 
-# Development mode
-yarn dev
-```
+- `yarn install --frozen-lockfile` устанавливает зависимости из `yarn.lock`.
+- `yarn dev` запускает локальную разработку на http://localhost:3000 по умолчанию.
+  Запускай сервер разработки только по просьбе пользователя.
+- `yarn build` последовательно запускает генераторы RSS и текстовой версии сайта,
+  затем собирает Next.js с Turbopack. Это основная проверка перед коммитом.
+- `yarn llms` обновляет текстовую версию без полной сборки.
+- `node scripts/gen-rss.js` отдельно обновляет RSS.
 
-## Code Style Guidelines
+В `package.json` нет отдельных команд для тестов и линтера.
+После правок интерфейса проверяй затронутые страницы на узком и широком экранах.
+При изменении зависимостей проверь повторную установку с `--frozen-lockfile`,
+сборку и аудит `osv-scanner scan source -L yarn.lock`, если сканер установлен.
+Не отключай проверки ради успешной сборки.
 
-### Prerequisites
-- This project uses **Pre-commit formatting** configured in package.json
-- Running tests must pass before committing (see Git Safety Protocol in tools)
+## Карта проекта
 
-### Import & Formatting Rules
+- `app/layout.jsx` задаёт язык, метаданные, тему, общую сетку и подвал.
+  Сначала подключаются стили `nextra-theme-blog`, затем `styles/main.css`.
+- `components/site-sidebar.jsx` содержит имя, описание, фото, навигацию и контакты.
+  Переключатель темы находится в `components/theme-toggle.jsx`.
+- `app/page.mdx` — главная. `app/certificates/page.mdx` — образование и сертификаты.
+- `app/mdx-components.jsx` оформляет MDX. Поле `h1: false` скрывает заголовок
+  на главной. Шапку статьи выводит `components/article-header.jsx`.
+- `app/posts/page.jsx` выводит список публикаций. `app/posts/get-posts.js`
+  получает страницы из Nextra и сортирует по дате от новых к старым.
+- `components/latest-posts.jsx` и `components/post-list.jsx` выводят последние
+  материалы и списки статей. Формат дат и подписи тегов — в `components/format.js`.
+- `app/tags/[tag]/page.jsx` создаёт страницы тегов при сборке.
+- `next.config.mjs` подключает Nextra и задаёт путь к MDX-компонентам для
+  Turbopack и webpack. При изменениях проверь обе настройки пути.
+- `public/` содержит изображения, шрифты, иконки и сгенерированные файлы.
 
-**General Formatting:**
-- Single quotes only (enforced by Prettier)
-- 2-space tab width (enforced by Prettier)
-- No trailing commas (enforced by Prettier)
-- No semicolons (enforced by Prettier)
-- Arrow parentheses required (e.g., `() => {}`)
+## Публикации и генераторы
 
-**JavaScript/JSX Imports:**
-```javascript
-// Import Nextra theme styles explicitly
-import 'nextra-theme-blog/style.css'
+Для публикации создай `app/posts/<slug>/page.mdx`. Используй короткий slug
+в kebab-case. Адрес материала — `/posts/<slug>`. Пример метаданных в начале файла
 
-// Use next/image for images
-import Image from 'next/image'
-
-// Import local CSS
-import '../styles/main.css'
-
-// Import components from next/head
-import Head from 'next/head'
-```
-
-**File Naming Convention:**
-- Pages: `.mdx` files in the `pages/` root (e.g., `index.mdx`, `blog.mdx`)
-- Blog Posts: `.mdx` files with frontmatter in `pages/posts/`
-- Configuration: `.js` files (next.config.js, theme.config.js)
-- Scripts: `.js` files for build automation
-
-### Markdown / MDX Style
-
-**Frontmatter Format (all MDX files):**
 ```yaml
 ---
-type: page                    # For root pages (index, blog)
-title: Page Title             # In Russian
-date: YYYY-MM-DD              # Date in ISO format
+title: Как организовать центр компетенций
+date: 2026-01-15
+description: Как собрать команду и оценить пользу центра.
+tags: [management, agile]
+author: Михаил Соколов
 ---
 ```
 
-**Blog Post Frontmatter:**
-```yaml
----
-type: post                    # Required for blog posts
-title: Post Title
-date: YYYY/MM/DD              # Local format preferred
-description: Short description
-tag: tag1, tag2               # Comma-separated tags
-author: Author Name
----
-```
+- Указывай дату в формате YYYY-MM-DD и теги массивом строк. Для нового тега
+  проверь подпись в `components/format.js` и страницу `/tags/<tag>`.
+- Для обычных страниц достаточно заголовка. Импорты MDX размещай после метаданных.
+- Используй `next/image` с размерами, содержательным `alt` и путём от корня сайта,
+  например `/images/photo.jpg`. Для увеличиваемых изображений есть `components/zoom-image.jsx`.
+- `scripts/gen-rss.js` читает публикации и создаёт `public/feed.xml`.
+  Этот файл исключён из Git.
+- `scripts/gen-llms.js` читает главную, образование и публикации. После изменения
+  контента обнови и проверь отслеживаемые `public/llms.txt`, `public/llms-full.txt`
+  и `public/robots.txt`. Исправляй источник или генератор, не редактируй вывод вручную.
 
-### JSX/React Style
+## Стиль и Git
 
-**Asynchronous Components:**
-```javascript
-export default async function MyComponent() {
-  // Async components require explicit return from components that await
-  const data = await fetchData()
-  return <div>{data}</div>
-}
-```
+- Следуй настройкам Prettier из `package.json`. Используй два пробела, одинарные
+  кавычки, скобки вокруг параметров стрелочных функций, без точек с запятой
+  и завершающих запятых. Автоматический pre-commit в проекте не настроен.
+- Имена компонентов пиши в PascalCase, имена файлов компонентов и классы CSS
+  в kebab-case. Сохраняй стили светлой и тёмной тем.
+- Меняй только файлы в рамках задачи. Согласуй изменения других каталогов
+  и сохраняй незавершённые правки пользователя.
+- Коммит и пуш выполняй только по явной просьбе. Не делай автоматический
+  force push в main или master.
+- Перед коммитом проверь `git status`, `git diff` и результаты сборки.
+  Добавь нужные файлы поимённо, проверь `git diff --cached` и объясни цель
+  изменения в сообщении коммита. После коммита снова проверь `git status`.
 
-**Image Components:**
-```javascript
-<Image 
-  src="/images/filename.jpg" 
-  alt="Description" 
-  width={450} 
-  height={450} 
-  priority      // For above-fold images
-  className="next-image logo"
-/>
-```
+<!-- BEGIN:nextjs-agent-rules -->
 
-**Inline Styles:**
-```javascript
-// Preferred for simple, custom styles
-<small style={{ display: 'block', marginTop: '8rem' }}>
+## This is NOT the Next.js you know
 
-// Style jsx tags for component-scoped styles
-<style jsx>{`
-  a {
-    float: right;
-  }
-  @media screen and (max-width: 480px) {
-    article {
-      padding-top: 2rem;
-      padding-bottom: 4rem;
-    }
-  }
-`}</style>
-```
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
 
-### Naming Conventions
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
-**Component Names:**
-- PascalCase for React components (e.g., `Nextra`, `Image`, `ComponentName`)
+<!-- END:nextjs-agent-rules -->
 
-**File Names:**
-- Nextra pages: `index.mdx` (root), `blog.mdx` (root)
-- Blog posts: `name.mdx` in `pages/posts/` (e.g., `tutorial-01.mdx`, `my-post.mdx`)
-- Configuration: kebab-case (next.config.js, theme.config.js)
+<!-- BEGIN:nextjs-agent-upgrade -->
 
-**CSS Classes:**
-- Use BEM or kebab-case: `.main.css`, `.logo`, `.next-image`
-- Custom styles in styles/ directory overwriting default Nextra theme
+## Next.js upgrade reminders
 
-## Error Handling & Edge Cases
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
-### Build Process
-- Build script (`yarn build`) runs RSS generation before Next.js build
-- RSS generation reads frontmatter from all blog posts in `pages/posts/`
-- Skip RSS generation for `index.mdx` files in posts directory
-- Frontmatter fields required: `title`, `date`, `description` (for RSS)
-- Tags must be comma-separated: `tag: speech, management`
-
-### Content Management
-- Invalid frontmatter will cause build failures
-- Missing or malformed dates cause issues with date sorting
-- Image paths should use absolute paths: `src="/images/..."`
-
-### Development
-- Development server runs on default Next.js port (likely 3000)
-- Font files in `public/fonts/` require preload in `_app.js`
-- RSS feed is auto-generated, requires proper frontmatter in posts
-
-## Important Files & Directories
-
-- `pages/_app.js` - Main components wrapper, global styles, preloads
-- `pages/_document.js` - HTML document template
-- `theme.config.js` - Site configuration, footer, custom elements
-- `next.config.js` - Next.js Nextra configuration
-- `package.json` - Dependencies, build scripts, Prettier config
-- `scripts/gen-rss.js` - RSS feed generation script
-- `scripts/gen-llms.js` - генератор агентской версии сайта: `public/llms.txt` (индекс), `public/llms-full.txt` (весь контент), `public/robots.txt`; запускается в `yarn build`, отдельно — `yarn llms`
-- `styles/main.css` - Custom styles override
-- `pages/posts/` - Blog post storage (all MDX files)
-- `pages/tags/` - Tag-based content
-- `public/` - Static assets (images, fonts, favicon)
-- `colors/` - Favicon and logo assets
-
-## Git Safety Protocol
-
-**IMPORTANT:**
-- Commit only when user explicitly requests
-- Pre-commit hooks are NOT configured (no .husky directory)
-- NO automatic force pushing to main/master
-- Development scripts must be explicitly asked for
-- Other directories should NOT be changed without consultation
-- Commit messages should focus on "why" not "what"
-
-**When creating a commit:**
-1. Run `git status` to see untracked/modified files
-2. Run `git diff` to review changes
-3. Draft a commit message focusing on the purpose
-4. Add files and commit with message
-5. Verify with `git status`
-
-## Pagination & Tag Structure
-
-**Automatic Page Generation (Nextra):**
-- Nextra automatically handles navigation between pages
-- Cleaner URLs: `/posts/post-name` instead of `/posts/post-name.html`
-- Tags are automatically linkable through `/tags` page structure
-
-## Rules
-
-- Always reply to the user in Russian unless explicitly stated otherwise.
+<!-- END:nextjs-agent-upgrade -->
