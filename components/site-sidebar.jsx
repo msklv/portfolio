@@ -84,12 +84,13 @@ export default function SiteSidebar() {
         </Link>
         <p className="role">GenAI Architect · Engineering Manager</p>
         <p className="tagline">
-          20+ лет в Tech. Отлаживаю процесс разработки масштабных систем:
-          архитектура, менеджмент, GenAI и DevOps.
+          Более 20 лет в ИТ. Проектирую сложные системы и руковожу инженерными
+          командами. Создаю экосистемы для прозрачной и безопасной совместной
+          работы людей и ИИ-агентов.
         </p>
         <p className="status">
           <span className="status-dot" aria-hidden="true" />
-          Открыт для научных команд — химия, биология, новые материалы
+          Открыт к сотрудничеству с научными командами в химии, биологии и материаловедении
         </p>
 
         <div className="portrait">
@@ -99,7 +100,7 @@ export default function SiteSidebar() {
             width={947}
             height={947}
             priority
-            sizes="(max-width: 1023px) 200px, 280px"
+            sizes="(max-width: 1023px) 72px, 280px"
           />
         </div>
 
